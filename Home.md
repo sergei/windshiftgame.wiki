@@ -20,3 +20,7 @@ To sail once again click **Back to Start** button.
 
 If you check the checkmark next to previous elapsed time the boat from the past race will sail together with you. 
 
+# Credits
+
+This game was inspired by the [Tactical Sailing](https://www.tacticalsailing.com/) game. Unfortunately it was missing some features, so I decided to put together something more simple, but with the features I needed.
+
