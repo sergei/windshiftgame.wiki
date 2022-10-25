@@ -1,8 +1,8 @@
 # Welcome to the Wind Shift Game
 
-The goal of the game is to sail to the windward mark, hit it and sail back to the finish line as fast as possible.
+The goal of the game is to sail to the windward mark and sail back to the finish fast as possible.
 
-Once you hit the weather mark the boat will automatically turn downwind. 
+To round the mark all you need is to sail to the starboard layline and cross it on a port tack. The boat will tack automatically to starboard, sail to the weather mark and automatically turn downwind.  That eliminates the need to be very precise in control of your boat, so you can stay focused on the course you want to sail.
 
 And yes, you need to hit the mark, not round it properly, it makes game much easier.
 
